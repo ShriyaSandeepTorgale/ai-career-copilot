@@ -36,7 +36,25 @@ Students and fresh graduates face a fragmented career preparation journey — sc
 
 ## 🖥️ Screenshots
 
-> *(Add screenshots of each module here)*
+>
+
+### 🏠 Home
+![Home](screenshots/home.png)
+
+### 📄 Resume Analyzer
+![Resume Analyzer](screenshots/resume_analyzer.png)
+
+### 🔍 Resume Analyzer
+![Resume Analyzer](screenshots/resume_analyzer_2.png)
+
+### 🗺️ Learning Roadmap
+![Learning Roadmap](screenshots/learning_roadmap.png)
+
+### 🎤 Interview Agent
+![Interview Agent](screenshots/interview_agent.png)
+
+### 💼 Internship Recommender
+![Internship Recommender](screenshots/internship_recommender.png)*
 
 ---
 
