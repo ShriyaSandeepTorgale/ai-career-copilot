@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+*.db
+career_copilot.db
+test.txt
